@@ -1,1 +1,2 @@
-The way to get started is to quit talking and begin doing. -Walt Disney
+I cannot teach anybody anything; I can only make them think.
+- Socrates
